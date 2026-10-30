@@ -1,5 +1,7 @@
 # 🎛️ XTouch Mini Script
 
+Custom Ableton Live Control Surface Script for the Behringer X-Touch Mini MIDI Controller.
+
 This script customizes the **Behringer X-Touch Mini** controller for advanced use with **Ableton Live**, overcoming the limitations of the native Mackie mode driver.
 
 CLAUDE AI in XTouch Mini IS COMING... see my another repository
@@ -79,5 +81,28 @@ Please note that the source code for this project is not publicly available. Onl
 
 For questions or commercial inquiries: 
 <img width="202" height="23" alt="image" src="https://github.com/user-attachments/assets/2c11d88e-c8e1-4fd1-9fd0-e4a9e9edb0bc" />
+
+## Related Topics
+
+- Behringer X-Touch Mini
+- Ableton Live
+- Ableton Live Control Surface
+- MIDI Controller
+- MIDI Remote Script
+- Custom Control Surface
+- MIDI Mapping
+- Python
+- Music Production
+- Live Performance
+- Mackie Control
+- DAW Controller Integration
+
+## Keywords
+
+X-Touch Mini, Behringer X-Touch Mini, Ableton Live, Ableton Live 12,
+Control Surface, Remote Script, MIDI Controller, MIDI Mapping,
+MIDI Control Surface, Mackie Control, Python, Music Production,
+Live Performance, DAW Controller, Custom MIDI Workflow
+
 
 
